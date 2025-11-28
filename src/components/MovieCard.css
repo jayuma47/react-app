@@ -1,0 +1,29 @@
+.movie-card {
+  background-color: #000;
+  color: #FFF;
+  width: 250px;
+  transition: all 0.25s ease-in-out;
+  margin: 30px;
+}
+
+.movie-card:hover {
+  transform: scale(1.05);
+  box-shadow: -20px -20px rgba(255, 8, 106, 0.8);
+}
+
+.movie-card img {
+  width: 100%;
+  padding: 0px!important;
+}
+
+.movie-card h3 {
+  color: #FF086A;
+}
+
+.movie-card p {
+  padding: 0px 10px 0px 10px;
+}
+
+.movie-card-body {
+  padding: 20px;
+}

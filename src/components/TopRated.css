@@ -1,0 +1,10 @@
+.topRated_grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  padding: 30px;
+}
+
+.topRated_header {
+  padding: 50px 0px;
+}
